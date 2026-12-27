@@ -1,29 +1,110 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daniel Garcia Serviços Médicos e Educacionais</title>
-  <meta name="google-site-verification" content="Zl182HjFYrGdQEN70_bO-1oCW84_6ys4z0gMe9-fc3k" />
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1 { font-size: 1.6rem; }
-    footer { margin-top: 48px; font-size: 0.9rem; color: #666; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel Garcia Serviços Médicos e Educacionais</title>
+<meta name="google-site-verification" content="Zl182HjFYrGdQEN70_bO-1oCW84_6ys4z0gMe9-fc3k" />
+<meta name="description" content="Apps de educação e saúde feitos por um médico: Kiko Words, primeiras palavras e frases em 9 idiomas para crianças pequenas.">
+<link rel="icon" href="kiko-words/img/icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10284a;background:#f4f8fc;line-height:1.6}
+a{color:#1e6fb8}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(150deg,#0e2a4d 0%,#164a7e 55%,#1e8fd8 100%);color:#fff;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(143,220,255,.35),transparent 70%)}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.mark{width:36px;height:36px;border-radius:10px;background:#fff;color:#164a7e;display:grid;place-items:center;font-weight:800}
+.lang button{font:inherit;font-size:.9rem;border:0;border-radius:999px;padding:6px 14px;margin-left:4px;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#164a7e;font-weight:600}
+.hero{padding:54px 0 76px;position:relative;z-index:1;max-width:700px}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:0 0 16px}
+.hero p{font-size:1.15rem;margin:0;color:#d6e9fb}
+.cta{display:inline-block;margin-top:26px;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:12px 24px;border-radius:999px;box-shadow:0 5px 0 #c85500}
+section{padding:56px 0 8px}
+h2{font-size:1.6rem;margin:0 0 20px}
+.app{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;background:#fff;border-radius:28px;padding:34px;box-shadow:0 10px 30px rgba(16,40,74,.08)}
+.app .top{display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.app .top img{width:72px;height:72px;border-radius:18px;box-shadow:0 6px 14px rgba(0,30,70,.2)}
+.app h3{margin:0;font-size:1.5rem}.app .sub{margin:0;color:#5a6d86}
+.app ul{margin:16px 0 22px;padding:0;list-style:none}.app li{padding-left:28px;position:relative;margin:7px 0}
+.app li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:12px;border-radius:50%;background:#43b6f3}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px}
+.btn.play{background:#ff7a1a;color:#fff;box-shadow:0 4px 0 #c85500}.btn.more{background:#e6f3ff;color:#164a7e}
+.links{margin-top:14px;font-size:.92rem}
+.shots{justify-content:center;gap:14px}
+.shots img{width:48%;max-width:210px;height:auto;border-radius:20px;box-shadow:0 10px 24px rgba(0,30,70,.2)}
+.shots img:last-child{margin-top:38px}
+.vals{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.val{background:#fff;border-radius:22px;padding:22px;box-shadow:0 4px 0 rgba(16,40,74,.05)}
+.val b{display:block;font-size:1.08rem;margin-bottom:6px}.val .ic{font-size:1.6rem;display:block;margin-bottom:8px}
+.contact{background:#fff;border-radius:22px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:18px 40px;box-shadow:0 4px 0 rgba(16,40,74,.05)}
+.contact div span{display:block;font-size:.85rem;color:#5a6d86}
+footer{text-align:center;font-size:.9rem;color:#5a6d86;padding:46px 20px 30px}
+[data-l]{display:none}body.pt [data-l=pt],body.en [data-l=en]{display:revert}
+body.pt .shots[data-l=pt],body.en .shots[data-l=en]{display:flex}
+body.pt [data-l=en],body.en [data-l=pt]{display:none!important}
+body.pt .val b[data-l=pt],body.en .val b[data-l=en],body.pt .contact span[data-l=pt],body.en .contact span[data-l=en]{display:block}
+@media(max-width:760px){.app{grid-template-columns:1fr;padding:24px}.hero{padding:30px 0 56px}}
+</style>
 </head>
-<body>
-  <h1>Daniel Garcia Serviços Médicos e Educacionais</h1>
-  <p>CNPJ: 68.724.515/0001-78</p>
-  <p>We develop digital apps focused on education and health, combining medical expertise with accessible, easy-to-use learning tools.</p>
-
-  <h2>Our apps</h2>
-  <ul>
-    <li><strong><a href="kiko-words/">Kiko Words</a></strong> — first words and everyday phrases in 9 languages for young children, with a lesson of the day, Kiko's journey and 7 games. <a href="kiko-words/privacy.html">Privacy Policy</a> · <a href="kiko-words/terms.html">Terms of Service</a></li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p>Email: [dgarcia.med@gmail.com]<br>[Sao Paulo, SP — Brazil]</p>
-
-  <footer>© 2026 Daniel Garcia Serviços Médicos e Educacionais</footer>
+<body class="pt">
+<header>
+ <div class="wrap">
+  <nav><div class="brand"><span class="mark">DG</span><span>Daniel Garcia Apps</span></div>
+   <div class="lang"><button type="button" data-set="pt" aria-pressed="true">PT</button><button type="button" data-set="en" aria-pressed="false">EN</button></div></nav>
+  <div class="hero">
+   <h1 data-l="pt">Apps de educação e saúde, feitos com cuidado de médico</h1>
+   <h1 data-l="en">Education and health apps, made with a doctor's care</h1>
+   <p data-l="pt">Unimos experiência médica e ferramentas de aprendizado simples, seguras e fáceis de usar, para crianças e famílias.</p>
+   <p data-l="en">We combine medical expertise with learning tools that are simple, safe and easy to use, for children and families.</p>
+   <a class="cta" href="#apps"><span data-l="pt">Conheça nossos apps</span><span data-l="en">See our apps</span></a>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section id="apps">
+  <h2><span data-l="pt">Nossos apps</span><span data-l="en">Our apps</span></h2>
+  <div class="app">
+   <div>
+    <div class="top"><img src="kiko-words/img/icon.png" alt=""><div><h3>Kiko Words</h3>
+     <p class="sub" data-l="pt">Idiomas para crianças pequenas</p><p class="sub" data-l="en">Languages for young children</p></div></div>
+    <ul data-l="pt"><li>Primeiras palavras e frases do dia a dia em 9 idiomas</li><li>Lição do dia de 5 minutos e a Jornada do Kiko por 9 lugares</li><li>32 temas, 318 palavras e frases, com voz gravada</li><li>Sem anúncios, sem contas e sem rastreamento</li></ul>
+    <ul data-l="en"><li>First words and everyday phrases in 9 languages</li><li>A 5-minute lesson of the day and Kiko's journey across 9 places</li><li>32 topics, 318 words and phrases, with a recorded voice</li><li>No ads, no accounts and no tracking</li></ul>
+    <div class="btns"><a class="btn play" href="https://play.google.com/store/apps/details?id=com.danielgarciaapps.kikowords"><span data-l="pt">Baixe no Google Play</span><span data-l="en">Get it on Google Play</span></a>
+     <a class="btn more" href="kiko-words/"><span data-l="pt">Saiba mais</span><span data-l="en">Learn more</span></a></div>
+    <p class="links"><a href="kiko-words/privacy.html"><span data-l="pt">Política de Privacidade</span><span data-l="en">Privacy Policy</span></a> · <a href="kiko-words/terms.html"><span data-l="pt">Termos de Uso</span><span data-l="en">Terms of Service</span></a></p>
+   </div>
+   <div class="shots" data-l="pt"><img src="kiko-words/img/s-pt-05.jpg" width="780" height="1560" alt="Jornada do Kiko: o castelo"><img src="kiko-words/img/s-pt-08.jpg" width="780" height="1560" alt="Balões"></div>
+   <div class="shots" data-l="en"><img src="kiko-words/img/s-en-05.jpg" width="780" height="1560" alt="Kiko's journey: the castle"><img src="kiko-words/img/s-en-08.jpg" width="780" height="1560" alt="Balloon pop"></div>
+  </div>
+ </section>
+ <section>
+  <h2><span data-l="pt">Como trabalhamos</span><span data-l="en">How we work</span></h2>
+  <div class="vals">
+   <div class="val"><span class="ic">🩺</span><b data-l="pt">Olhar de médico</b><b data-l="en">A doctor's view</b><span data-l="pt">Cada app nasce do cuidado com o desenvolvimento e o bem-estar de quem usa.</span><span data-l="en">Every app starts from care for the development and well-being of the people who use it.</span></div>
+   <div class="val"><span class="ic">🧒</span><b data-l="pt">Feito para crianças</b><b data-l="en">Made for children</b><span data-l="pt">Sem pressão e sem sequências para perder: aprender é brincar, no ritmo de cada um.</span><span data-l="en">No pressure and no streaks to lose: learning is play, at each child's own pace.</span></div>
+   <div class="val"><span class="ic">🔒</span><b data-l="pt">Privacidade primeiro</b><b data-l="en">Privacy first</b><span data-l="pt">Sem anúncios, sem contas e sem rastreamento. Os dados ficam no aparelho.</span><span data-l="en">No ads, no accounts and no tracking. Data stays on the device.</span></div>
+  </div>
+ </section>
+ <section>
+  <h2><span data-l="pt">Contato</span><span data-l="en">Contact</span></h2>
+  <div class="contact">
+   <div><span>E-mail</span><a href="mailto:dgarcia.med@gmail.com">dgarcia.med@gmail.com</a></div>
+   <div><span data-l="pt">Suporte do Kiko Words</span><span data-l="en">Kiko Words support</span><a href="mailto:kikoapp4kids@gmail.com">kikoapp4kids@gmail.com</a></div>
+   <div><span data-l="pt">Local</span><span data-l="en">Location</span>São Paulo, SP, Brasil</div>
+   <div><span>CNPJ</span>68.724.515/0001-78</div>
+  </div>
+ </section>
+</main>
+<footer>© 2026 Daniel Garcia Serviços Médicos e Educacionais</footer>
+<script>
+(function(){const set=l=>{document.body.className=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))};
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>set(b.dataset.set)));
+if(!(navigator.language||'').toLowerCase().startsWith('pt'))set('en')})();
+</script>
 </body>
 </html>
