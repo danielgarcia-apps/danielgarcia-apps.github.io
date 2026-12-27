@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiko Words: Languages for Kids</title>
+<meta name="description" content="Kiko Words helps young children learn their first words and everyday phrases in 9 languages with Kiko the parrot: a lesson of the day, Kiko's journey and 7 games. No ads, no accounts.">
+<link rel="icon" href="img/icon.png">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#10284a;background:#eaf8ff;line-height:1.55}
+header{background:linear-gradient(160deg,#8fdcff,#43b6f3 55%,#1e8fd8);color:#fff;padding:28px 20px 34px;text-align:center}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 20px rgba(0,30,70,.25)}
+h1{margin:12px 0 4px;font-size:2rem}header p{margin:0 auto;max-width:620px;font-size:1.1rem;color:#0b3557}
+.lang{margin-top:14px}.lang button{font:inherit;border:0;border-radius:999px;padding:6px 16px;margin:0 3px;background:rgba(255,255,255,.35);color:#0b3557;cursor:pointer}.lang button[aria-pressed=true]{background:#fff;font-weight:600}
+.play{display:inline-block;margin-top:18px;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;box-shadow:0 5px 0 #c85500}
+main{max-width:980px;margin:0 auto;padding:10px 20px 40px}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 2px 8px;scroll-snap-type:x mandatory}.shots img{width:216px;height:384px;border-radius:18px;flex:none;scroll-snap-align:start;box-shadow:0 6px 16px rgba(0,30,70,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.card{background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 4px 0 rgba(0,0,0,.06)}.card h2{margin:0 0 6px;font-size:1.15rem}.card p{margin:0}
+footer{text-align:center;font-size:.9rem;color:#5a6d86;padding:20px}footer a{color:#1e6fb8}
+[data-l]{display:none}body.en [data-l=en],body.pt [data-l=pt]{display:revert}
+</style>
+</head>
+<body class="en">
+<header>
+  <img src="img/icon.png" alt="">
+  <h1>Kiko Words</h1>
+  <p data-l="en">First words and everyday phrases in 9 languages, with Kiko the parrot.</p>
+  <p data-l="pt">Primeiras palavras e frases do dia a dia em 9 idiomas, com o papagaio Kiko.</p>
+  <div class="lang"><button type="button" data-set="en" aria-pressed="true">English</button><button type="button" data-set="pt" aria-pressed="false">Português</button></div>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.danielgarciaapps.kikowords"><span data-l="en">Get it on Google Play</span><span data-l="pt">Baixe no Google Play</span></a>
+</header>
+<main>
+  <div class="shots" data-l="en"><img src="img/en-1.jpg" alt="Home: first words in 9 languages"><img src="img/en-2.jpg" alt="Lesson of the day"><img src="img/en-3.jpg" alt="Kiko's journey"><img src="img/en-4.jpg" alt="Hide and seek"><img src="img/en-5.jpg" alt="Everyday phrases"><img src="img/en-8.jpg" alt="Progress for parents"></div>
+  <div class="shots" data-l="pt"><img src="img/pt-1.jpg" alt="Início: primeiras palavras em 9 idiomas"><img src="img/pt-2.jpg" alt="Lição do dia"><img src="img/pt-3.jpg" alt="Jornada do Kiko"><img src="img/pt-4.jpg" alt="Esconde-esconde"><img src="img/pt-5.jpg" alt="Frases do dia a dia"><img src="img/pt-8.jpg" alt="Progresso para os pais"></div>
+  <div class="grid" data-l="en">
+    <div class="card"><h2>Lesson of the day</h2><p>Five minutes, always the same rhythm: listen and repeat three new words, tap the picture you hear, then say the name before Kiko does. Words come back for review over the following days.</p></div>
+    <div class="card"><h2>Kiko's journey</h2><p>Fly with Kiko from stop to stop across the farm, with new games such as hide and seek and feeding time. Words met on the journey come back in the lessons.</p></div>
+    <div class="card"><h2>Everyday phrases</h2><p>"I'm thirsty", "Where's the toilet?", "Wash your hands": what a child needs to say, and what grown-ups say, at home or at school.</p></div>
+    <div class="card"><h2>9 languages, 7 games</h2><p>English, Spanish, French, Portuguese, German, Italian, Dutch, Japanese and Chinese, with menus in your child's own language. 20 topics with 7 games each.</p></div>
+    <div class="card"><h2>Made for little ones</h2><p>Big pictures, a natural recorded voice and no reading needed. Small children start with two pictures to choose from; more appear as they get them right.</p></div>
+    <div class="card"><h2>For parents</h2><p>No ads, no accounts, no tracking: progress stays on the device and no internet is needed. Free to try, with one single purchase for everything.</p></div>
+  </div>
+  <div class="grid" data-l="pt">
+    <div class="card"><h2>Lição do dia</h2><p>Cinco minutos, sempre no mesmo ritmo: ouvir e repetir três palavras novas, tocar na figura que ouviu e dizer o nome antes do Kiko. As palavras voltam para revisão nos dias seguintes.</p></div>
+    <div class="card"><h2>Jornada do Kiko</h2><p>Voe com o Kiko de parada em parada pela fazenda, com jogos novos como esconde-esconde e hora de comer. As palavras da jornada voltam nas lições.</p></div>
+    <div class="card"><h2>Frases do dia a dia</h2><p>"Estou com sede", "Onde fica o banheiro?", "Lave as mãos": o que a criança precisa dizer e o que os adultos dizem, em casa ou na escola.</p></div>
+    <div class="card"><h2>9 idiomas, 7 jogos</h2><p>Inglês, espanhol, francês, português, alemão, italiano, holandês, japonês e chinês, com menus no idioma da criança. 20 temas com 7 jogos cada.</p></div>
+    <div class="card"><h2>Feito para os pequenos</h2><p>Figuras grandes, voz gravada natural e nada para ler. Crianças pequenas começam escolhendo entre duas figuras, e mais aparecem conforme elas acertam.</p></div>
+    <div class="card"><h2>Para os pais</h2><p>Sem anúncios, sem contas, sem rastreamento: o progresso fica no aparelho e não precisa de internet. Grátis para experimentar, com uma única compra para liberar tudo.</p></div>
+  </div>
+</main>
+<footer>
+  <a href="privacy.html"><span data-l="en">Privacy Policy</span><span data-l="pt">Política de Privacidade</span></a> · <a href="terms.html"><span data-l="en">Terms of Service</span><span data-l="pt">Termos de Uso</span></a> · kikoapp4kids@gmail.com<br>
+  © 2026 Daniel Garcia Serviços Médicos e Educacionais · <span data-l="en">Pictures: Noto Emoji © Google LLC, Apache License 2.0</span><span data-l="pt">Figuras: Noto Emoji © Google LLC, Licença Apache 2.0</span>
+</footer>
+<script>
+(function(){const set=l=>{document.body.className=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l))};
+document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>set(b.dataset.set)));
+if((navigator.language||'').toLowerCase().startsWith('pt'))set('pt')})();
+</script>
+</body>
+</html>
