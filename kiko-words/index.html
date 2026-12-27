@@ -14,11 +14,15 @@ h1{margin:12px 0 4px;font-size:2rem}header p{margin:0 auto;max-width:620px;font-
 .lang{margin-top:14px}.lang button{font:inherit;border:0;border-radius:999px;padding:6px 16px;margin:0 3px;background:rgba(255,255,255,.35);color:#0b3557;cursor:pointer}.lang button[aria-pressed=true]{background:#fff;font-weight:600}
 .play{display:inline-block;margin-top:18px;background:#ff7a1a;color:#fff;text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;box-shadow:0 5px 0 #c85500}
 main{max-width:980px;margin:0 auto;padding:10px 20px 40px}
-.shots{display:flex;gap:14px;overflow-x:auto;padding:22px 2px 8px;scroll-snap-type:x mandatory}.shots img{width:216px;height:384px;border-radius:18px;flex:none;scroll-snap-align:start;box-shadow:0 6px 16px rgba(0,30,70,.18)}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px 22px;margin-top:34px}
+.shots h2{grid-column:1/-1;margin:0;text-align:center;font-size:1.5rem}
+.shots figure{margin:0;text-align:center}.shots img{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;border-radius:24px;box-shadow:0 8px 22px rgba(0,30,70,.2)}
+.shots figcaption{margin-top:10px;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
 .card{background:#fff;border-radius:20px;padding:18px 20px;box-shadow:0 4px 0 rgba(0,0,0,.06)}.card h2{margin:0 0 6px;font-size:1.15rem}.card p{margin:0}
 footer{text-align:center;font-size:.9rem;color:#5a6d86;padding:20px}footer a{color:#1e6fb8}
 [data-l]{display:none}body.en [data-l=en],body.pt [data-l=pt]{display:revert}
+body.en .shots[data-l=en],body.pt .shots[data-l=pt],body.en .grid[data-l=en],body.pt .grid[data-l=pt]{display:grid}
 </style>
 </head>
 <body class="en">
@@ -31,8 +35,6 @@ footer{text-align:center;font-size:.9rem;color:#5a6d86;padding:20px}footer a{col
   <a class="play" href="https://play.google.com/store/apps/details?id=com.danielgarciaapps.kikowords"><span data-l="en">Get it on Google Play</span><span data-l="pt">Baixe no Google Play</span></a>
 </header>
 <main>
-  <div class="shots" data-l="en"><img src="img/en-1.jpg" alt="Home: first words in 9 languages"><img src="img/en-2.jpg" alt="Lesson of the day"><img src="img/en-3.jpg" alt="Kiko's journey"><img src="img/en-4.jpg" alt="Hide and seek"><img src="img/en-5.jpg" alt="Everyday phrases"><img src="img/en-8.jpg" alt="Progress for parents"></div>
-  <div class="shots" data-l="pt"><img src="img/pt-1.jpg" alt="Início: primeiras palavras em 9 idiomas"><img src="img/pt-2.jpg" alt="Lição do dia"><img src="img/pt-3.jpg" alt="Jornada do Kiko"><img src="img/pt-4.jpg" alt="Esconde-esconde"><img src="img/pt-5.jpg" alt="Frases do dia a dia"><img src="img/pt-8.jpg" alt="Progresso para os pais"></div>
   <div class="grid" data-l="en">
     <div class="card"><h2>Lesson of the day</h2><p>Five minutes, always the same rhythm: listen and repeat three new words, tap the picture you hear, then say the name before Kiko does. Words come back for review over the following days.</p></div>
     <div class="card"><h2>Kiko's journey</h2><p>Fly with Kiko across 9 places, from the farm and the sea to a dark cave and a castle. Every stop is a small game: hide and seek, feeding time, shadows, counting, torchlight, build the tower and more. Words met on the journey come back in the lessons.</p></div>
@@ -49,6 +51,36 @@ footer{text-align:center;font-size:.9rem;color:#5a6d86;padding:20px}footer a{col
     <div class="card"><h2>Feito para os pequenos</h2><p>Figuras grandes, voz gravada natural e nada para ler. Crianças pequenas começam escolhendo entre duas figuras, e mais aparecem conforme elas acertam.</p></div>
     <div class="card"><h2>Para os pais</h2><p>Sem anúncios, sem contas, sem rastreamento: o progresso fica no aparelho e não precisa de internet. Grátis para experimentar, com uma única compra para liberar tudo.</p></div>
   </div>
+  <section class="shots" data-l="en"><h2>See the app</h2>
+    <figure><img src="img/s-en-01.jpg" width="780" height="1560" alt="Home: first words in 9 languages"><figcaption>Home: first words in 9 languages</figcaption></figure>
+    <figure><img src="img/s-en-02.jpg" width="780" height="1560" alt="Lesson of the day"><figcaption>Lesson of the day</figcaption></figure>
+    <figure><img src="img/s-en-03.jpg" width="780" height="1560" alt="Kiko's journey: the cave"><figcaption>Kiko's journey: the cave</figcaption></figure>
+    <figure><img src="img/s-en-04.jpg" width="780" height="1560" alt="Torchlight: find it in the dark" loading="lazy"><figcaption>Torchlight: find it in the dark</figcaption></figure>
+    <figure><img src="img/s-en-05.jpg" width="780" height="1560" alt="Kiko's journey: the castle" loading="lazy"><figcaption>Kiko's journey: the castle</figcaption></figure>
+    <figure><img src="img/s-en-06.jpg" width="780" height="1560" alt="Build the tower" loading="lazy"><figcaption>Build the tower</figcaption></figure>
+    <figure><img src="img/s-en-07.jpg" width="780" height="1560" alt="Learn words" loading="lazy"><figcaption>Learn words</figcaption></figure>
+    <figure><img src="img/s-en-08.jpg" width="780" height="1560" alt="Balloon pop" loading="lazy"><figcaption>Balloon pop</figcaption></figure>
+    <figure><img src="img/s-en-09.jpg" width="780" height="1560" alt="Picture quiz" loading="lazy"><figcaption>Picture quiz</figcaption></figure>
+    <figure><img src="img/s-en-10.jpg" width="780" height="1560" alt="Build the word" loading="lazy"><figcaption>Build the word</figcaption></figure>
+    <figure><img src="img/s-en-11.jpg" width="780" height="1560" alt="Kiko's basket" loading="lazy"><figcaption>Kiko's basket</figcaption></figure>
+    <figure><img src="img/s-en-12.jpg" width="780" height="1560" alt="Everyday phrases" loading="lazy"><figcaption>Everyday phrases</figcaption></figure>
+    <figure><img src="img/s-en-13.jpg" width="780" height="1560" alt="Progress for parents" loading="lazy"><figcaption>Progress for parents</figcaption></figure>
+  </section>
+  <section class="shots" data-l="pt"><h2>Veja o app por dentro</h2>
+    <figure><img src="img/s-pt-01.jpg" width="780" height="1560" alt="Início: primeiras palavras em 9 idiomas"><figcaption>Início: primeiras palavras em 9 idiomas</figcaption></figure>
+    <figure><img src="img/s-pt-02.jpg" width="780" height="1560" alt="Lição do dia"><figcaption>Lição do dia</figcaption></figure>
+    <figure><img src="img/s-pt-03.jpg" width="780" height="1560" alt="Jornada do Kiko: a caverna"><figcaption>Jornada do Kiko: a caverna</figcaption></figure>
+    <figure><img src="img/s-pt-04.jpg" width="780" height="1560" alt="Lanterna: ache no escuro" loading="lazy"><figcaption>Lanterna: ache no escuro</figcaption></figure>
+    <figure><img src="img/s-pt-05.jpg" width="780" height="1560" alt="Jornada do Kiko: o castelo" loading="lazy"><figcaption>Jornada do Kiko: o castelo</figcaption></figure>
+    <figure><img src="img/s-pt-06.jpg" width="780" height="1560" alt="Construa a torre" loading="lazy"><figcaption>Construa a torre</figcaption></figure>
+    <figure><img src="img/s-pt-07.jpg" width="780" height="1560" alt="Aprender palavras" loading="lazy"><figcaption>Aprender palavras</figcaption></figure>
+    <figure><img src="img/s-pt-08.jpg" width="780" height="1560" alt="Balões" loading="lazy"><figcaption>Balões</figcaption></figure>
+    <figure><img src="img/s-pt-09.jpg" width="780" height="1560" alt="Quiz de figuras" loading="lazy"><figcaption>Quiz de figuras</figcaption></figure>
+    <figure><img src="img/s-pt-10.jpg" width="780" height="1560" alt="Monte a palavra" loading="lazy"><figcaption>Monte a palavra</figcaption></figure>
+    <figure><img src="img/s-pt-11.jpg" width="780" height="1560" alt="A cesta do Kiko" loading="lazy"><figcaption>A cesta do Kiko</figcaption></figure>
+    <figure><img src="img/s-pt-12.jpg" width="780" height="1560" alt="Frases do dia a dia" loading="lazy"><figcaption>Frases do dia a dia</figcaption></figure>
+    <figure><img src="img/s-pt-13.jpg" width="780" height="1560" alt="Progresso para os pais" loading="lazy"><figcaption>Progresso para os pais</figcaption></figure>
+  </section>
 </main>
 <footer>
   <a href="privacy.html"><span data-l="en">Privacy Policy</span><span data-l="pt">Política de Privacidade</span></a> · <a href="terms.html"><span data-l="en">Terms of Service</span><span data-l="pt">Termos de Uso</span></a> · kikoapp4kids@gmail.com<br>
